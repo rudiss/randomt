@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "test": "node transactions.test.js"
   },
   "dependencies": {
     "cors": "^2.8.5",

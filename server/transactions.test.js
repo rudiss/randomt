@@ -10,7 +10,7 @@ test("POST saves and get returns transaction", async () => {
   const createRes = await request(app)
     .post('/api/transactions')
     .send({ amount: 12.5, description: 'Coffee' })
-  expect(201);
+    .expect(201);
 
   assert.equal(createRes.body.description, "Coffee")
   assert.equal(createRes.body.amount, 12.5)
